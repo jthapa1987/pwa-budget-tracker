@@ -1,0 +1,32 @@
+{
+  "name": "pwa-budget-tracker",
+  "version": "1.0.0",
+  "description": "Budget tracker with offline functionality",
+  "main": "server.js",
+  "scripts": {
+  
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jthapa1987/pwa-budget-tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jthapa1987/pwa-budget-tracker/issues"
+  },
+  "homepage": "https://github.com/jthapa1987/pwa-budget-tracker#readme",
+  "dependencies": {
+    "compression": "^1.8.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.2",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
